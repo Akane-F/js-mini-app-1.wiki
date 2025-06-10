@@ -3,3 +3,4 @@ https://www.figma.com/design/C0fGaWAjcPNBGTRm0DSXNW/Tamagotchi-Concept--Communit
 
 ## Assets
 https://mandinhart.itch.io/garden-cozy-kit-uigui-buttons-and-icons
+https://hiyokoyarou.com/
